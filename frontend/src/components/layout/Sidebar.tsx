@@ -4,6 +4,7 @@ import {
   FiUsers,
   FiBox,
   FiFileText,
+  FiTrendingUp,
 } from "react-icons/fi";
 
 const Sidebar = () => {
@@ -27,6 +28,11 @@ const Sidebar = () => {
       name: "Challans",
       path: "/challans",
       icon: <FiFileText size={20} />,
+    },
+    {
+      name: "Sales",
+      path: "/sales-report",
+      icon: <FiTrendingUp size={20} />,
     },
   ];
 
